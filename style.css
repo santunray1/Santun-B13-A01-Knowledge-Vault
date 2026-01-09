@@ -1,0 +1,21 @@
+*{
+    margin: 0;
+    padding: 0;
+    background-color: rgb(0, 255, 255);
+}
+.top-navigation {
+    width:1600px;
+    /* height:92px; */
+    border: 1px solid rgb(255, 0, 0);
+    justify-content:space-around;
+    background-color: aliceblue;
+}
+header .top-navigation{
+    background-color: aliceblue;
+}
+.navigation-container{
+    display: flex;
+}
+header .navigation-container-text{
+    text-decoration: none;
+}
