@@ -1,43 +1,22 @@
 *{
     margin: 0;
     padding: 0;
-    /* background-color: rgb(212, 126, 126); */
+
 }
-.navigation-styles{
+/* /* .top-navigation{
     display: flex;
-    background-color: aqua;
+    background-color: rgb(255, 255, 255);
     width: 1600px;
     height: 92px;
-    text-decoration: none;
+} */
 
-}
-
-.navigation-styles .navigation-container .navigation-container-text a{
+/* .navigation-styles .navigation-container .navigation-container-text a{
     gap: 240px;
 }
 .navigation-container-text{
     gap: 100px;
     text-decoration: none;
     text-justify: auto;
-}
-
-
-/* .logo{
-    padding: 16px 1341px 16px 120px
-} */
-/* .navigation-container-text{
-    padding: 0;
-} */
-
-
-.top-navigation {
-    width:1600px;
-    height:92px;
-    /* border: 1px solid rgb(255, 0, 0); */
-    justify-content:space-around;
-    background-color: aliceblue;
-    display: flex;
-    /* padding: 154px 341px ; */
 }
 header .top-navigation{
     background-color: aliceblue;
@@ -51,12 +30,66 @@ header .navigation-container-text{
 
 .navigation-container-text{
     display: flex;
-}
+} */
 .btn{
-    background-color:#ff00bf68;
+    background-color:#00ff6668;
     padding: 12px 16px;
+} */
 
+.top-navigation{
+    width:auto ;
+    background-color: #ffffff;
 }
+.navigation-styles{
+    padding: 20px 80px;
+}
+.navigation-container{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.logo img{
+    width: 139px;
+    height: 60px;
+    /* background-color: #ffd3d3; */
+}
+.navigation-container-text{
+    list-style: none;
+    display: flex;
+    gap: 32px;
+    margin: 0;
+    padding: 0;
+}
+.navigation-container-text li a{
+    text-decoration: none;
+    color: #000000;
+    font-weight: 500px;
+    /* transition: 0.3s; */
+}
+.navigation-container-text li a:hover{
+    background-color: red;
+    color: white
+}
+
+.btn-top button{
+    border: none;
+    background-color: #469165;
+    padding: 12px 24px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+.btn-top button a{
+    text-decoration: none;
+    color:#FFFFFF;
+    font-size: 14px;
+    font-weight: 600px;
+}
+.btn-top button:hover{
+    background: #ff0000;
+}
+
+
+
 
 
 
@@ -97,15 +130,18 @@ header .navigation-container-text{
 }
 .banner .banner-top-text{
     background-color: white;
-    color: rgb(12, 255, 93);
-    font-size: small;
-    border-radius: 10px;
-    padding: 10px;
+    color:#276941;
+    font-size: 16px;
+    border-radius: 1000px;
+    padding: 8px 12px;
     background-size: 15px;
-    width: 150px;
+    width: 229px;
+    height: 35px;
+    text-align: center;
     /* align-items: center;
     paint-order:initial; */
     align-content: space-between;
+    margin: 0 auto;
 }
 
 .notes-section{
@@ -122,33 +158,15 @@ header .navigation-container-text{
     color: #627382;
     font-size: 16px;
 }
-/* .note-cords{
-    display: flex;
-    justify-content: space-between;
-}
-.note-cord{
-    background: #FFFFFF;
-    width: 1360px;
-    height: 300px;
-    gap: 24px;
-    padding: 30px;
-    border-radius: 12px;
-} */
 
 .notes-section .card-container{
   padding: 50px;
 }
-
-
-
-
 .card-container{
     /* background: #776767; */
     display: flex;
-    gap: 50px;
-    
+    gap: 50px; 
 }
-
 .card-container .card{
     /* border: 1px solid red; */
     padding: 24px;
@@ -273,4 +291,49 @@ header .navigation-container-text{
 }
 .btn .early-btn{
     color: #ffffff;
+}
+
+.footer-secton{
+    background: #001931;
+    max-width:aouto;
+    height: 348px;
+    padding: 120px 30px;
+    gap: 80px;
+
+}
+.footer-top{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    /* margin-bottom: 120px; */
+}
+.foot-logo{
+    width: 350px;
+    height: 60px;
+    gap: 16px;
+    margin-bottom: ;
+}
+
+.main-foot{
+    padding: 120px;
+    
+}
+.foot-links{
+    color: #F7F6F2;
+    font-size: 40px;
+}
+.foot-links:hover{
+    color: #ff0000;
+}
+
+.foot-links a{
+    gap: 100px;
+}
+
+.foot-copy{
+    color: white;
+    align-items: center;
+    margin-left: 520px;
+    margin-top: 15px;
+    
 }
