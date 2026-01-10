@@ -1,14 +1,43 @@
 *{
     margin: 0;
     padding: 0;
-    background-color: rgb(0, 255, 255);
+    /* background-color: rgb(212, 126, 126); */
 }
+.navigation-styles{
+    display: flex;
+    background-color: aqua;
+    width: 1600px;
+    height: 92px;
+    text-decoration: none;
+
+}
+
+.navigation-styles .navigation-container .navigation-container-text a{
+    gap: 240px;
+}
+.navigation-container-text{
+    gap: 100px;
+    text-decoration: none;
+    text-justify: auto;
+}
+
+
+/* .logo{
+    padding: 16px 1341px 16px 120px
+} */
+/* .navigation-container-text{
+    padding: 0;
+} */
+
+
 .top-navigation {
     width:1600px;
-    /* height:92px; */
-    border: 1px solid rgb(255, 0, 0);
+    height:92px;
+    /* border: 1px solid rgb(255, 0, 0); */
     justify-content:space-around;
     background-color: aliceblue;
+    display: flex;
+    /* padding: 154px 341px ; */
 }
 header .top-navigation{
     background-color: aliceblue;
@@ -18,4 +47,63 @@ header .top-navigation{
 }
 header .navigation-container-text{
     text-decoration: none;
+}
+
+.navigation-container-text{
+    display: flex;
+}
+.btn{
+    background-color:#ff00bf68;
+    padding: 12px 16px;
+
+}
+
+
+
+.font-open-sans{
+  font-family: "Open Sans", sans-serif;
+  font-optical-sizing: auto;
+}
+
+.banner{
+    height: 90vh;
+    background:linear-gradient(rgba(0,0,0,.6),rgba(0,0,0,.6));
+    background: url(./assets/hero-bg.png);
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+}
+.banner span{
+    color: #30B868;
+}
+.banner-buttons{
+    margin-top: 20px;
+}
+.primary{
+    background: #2f9e44;
+    color: white;
+    text-decoration: none;
+}
+.outline{
+    border: 2px solid white;
+    color: white;
+    text-decoration: none;
+    /* enable-background: accumulate;
+    text-transform: none; */
+    background: transparent;
+}
+.banner .banner-top-text{
+    background-color: white;
+    color: rgb(12, 255, 93);
+    font-size: small;
+    border-radius: 10px;
+    padding: 10px;
+    background-size: 15px;
+    width: 150px;
+    /* align-items: center;
+    paint-order:initial; */
+    align-content: space-between;
 }
